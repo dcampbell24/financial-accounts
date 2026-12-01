@@ -3,7 +3,7 @@ name = "financial-accounts"
 description = "Application for tracking your finances"
 version = "0.4.1"
 edition = "2024"
-rust-version = "1.90"
+rust-version = "1.92"
 license = "MIT OR Apache-2.0"
 keywords = ["finance"]
 categories = ["finance"]
@@ -28,7 +28,7 @@ plotters = "0.3"
 plotters-iced2 = "0.14"
 regex = "1"
 reqwest = "0.13"
-rfd = { version = "0.17", default-features = false, features = ["xdg-portal"] }
+rfd = { version = "0.18", default-features = false, features = ["xdg-portal"] }
 ron = "0.12"
 rust_decimal = "1"
 rust_decimal_macros = "1"
