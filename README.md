@@ -1,9 +1,9 @@
 # financial-accounts
 
-[![github]][github-link]&ensp;[![crates-io]][crates-io-link]&ensp;[![docs-rs]][docs-rs-link]
+[![codeberg]][codeberg-link]&ensp;[![crates-io]][crates-io-link]&ensp;[![docs-rs]][docs-rs-link]
 
-[github]: https://img.shields.io/badge/github-8da0cb?logo=github
-[github-link]: https://github.com/dcampbell24/financial-accounts
+[codeberg]: https://img.shields.io/badge/codeberg.org-gray?logo=codeberg
+[codeberg-link]: https://codeberg.org/dcampbell/financial-accounts
 [crates-io]: https://img.shields.io/badge/crates.io-fc8d62?logo=rust
 [crates-io-link]: https://crates.io/crates/financial-accounts
 [docs-rs]: https://img.shields.io/badge/docs.rs-66c2a5?logo=docs.rs
