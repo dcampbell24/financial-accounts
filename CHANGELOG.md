@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - cargo update
 
-## [0.4.1]
+## [0.4.1] 2026-12-26
 
 ### Changed
 
@@ -89,6 +89,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First release!
 
+[0.4.1]: https://crates.io/crates/financial-accounts/0.4.1
 [0.4.0]: https://crates.io/crates/financial-accounts/0.4.0
 [0.3.0]: https://crates.io/crates/financial-accounts/0.3.0
 [0.2.0]: https://crates.io/crates/financial-accounts/0.2.0
