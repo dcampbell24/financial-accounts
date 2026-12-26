@@ -7,7 +7,6 @@ rust-version = "1.92"
 license = "MIT OR Apache-2.0"
 keywords = ["finance"]
 categories = ["finance"]
-# homepage = ""
 documentation = "https://docs.rs/financial-accounts"
 repository = "https://codeberg.org/dcampbell/financial-accounts"
 readme = "README.md"
