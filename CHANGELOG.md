@@ -11,13 +11,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - cargo update
 
-## [0.4.1] 2026-12-26
+## [0.4.1] 2026-02-01
 
 ### Changed
 
 - Don't set the window size to INFINITE, so the program runs on macOS.
 
-## [0.4.0]
+## [0.4.0] 2026-02-01
 
 ## Changed
 
