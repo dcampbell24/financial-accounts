@@ -39,9 +39,13 @@ webbrowser = "1"
 yahoo_finance_api = { version = "5", features = ["decimal"] }
 
 [lints.clippy]
-cargo = "warn"
-pedantic = "warn"
-
+cargo = "deny"
+complexity = "deny"
+correctness = "deny"
+pedantic = "deny"
+perf = "deny"
+style = "deny"
+suspicious = "deny"
 multiple_crate_versions = { level = "allow", priority = 1 }
 
 [package.metadata.deb]
