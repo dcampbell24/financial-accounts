@@ -1,5 +1,5 @@
 Name:          financial-accounts-copenhagen
-Version:       0.4.2
+Version:       0.4.1
 Release:       1%{?dist}
 Summary:       Application for tracking your finances
 License:       MIT OR Apache-2.0
