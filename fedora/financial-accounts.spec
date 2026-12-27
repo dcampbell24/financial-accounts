@@ -11,10 +11,11 @@ BuildRequires: mold
 BuildRequires: cargo
 BuildRequires: libappstream-glib
 BuildRequires: desktop-file-utils
+BuildRequires: fontconfig-devel
+BuildRequires: freetype-devel
 
-Requires:      glibc
-Requires:      hicolor-icon-theme
-Requires:      openssl
+Requires: glibc
+Requires: hicolor-icon-theme
 
 %global _description %{expand:
 Application for tracking your finances}
