@@ -1,4 +1,4 @@
-Name:          financial-accounts-copenhagen
+Name:          financial-accounts
 Version:       0.4.1
 Release:       1%{?dist}
 Summary:       Application for tracking your finances
